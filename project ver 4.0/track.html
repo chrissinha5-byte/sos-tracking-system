@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tracking</title>
+</head>
+<body>
+
+<h2>Tracking user...</h2>
+
+<script>
+const uid = new URLSearchParams(location.search).get("uid");
+document.body.innerHTML += "<p>User ID: " + uid + "</p>";
+</script>
+
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Leaflet Map -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+</head>
+
+<body>
+
+<header>🚨 SOS Dashboard</header>
+
+<div class="container">
+
+  <div class="card">
+    <h2>Profile</h2>
+    <input id="name" placeholder="Full Name">
+    <input id="phone" placeholder="Phone Number">
+    <button onclick="saveProfile()">Save</button>
+  </div>
+
+  <div class="card">
+    <h2>Live Location</h2>
+    <div id="map"></div>
+  </div>
+
+  <div class="card">
+    <h2>Emergency Contacts</h2>
+    <input id="contact" placeholder="Phone Number">
+    <button onclick="addContact()">Add Contact</button>
+    <div id="list"></div>
+  </div>
+
+</div>
+
+<div class="sos">
+  <button onclick="sendSOS()">🚨 SEND SOS</button>
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
